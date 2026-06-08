@@ -1,0 +1,38 @@
+{
+  "MTH_102": [
+    {"question": "What is the derivative of sin(x)?", "answer": "cos(x)"},
+    {"question": "State the Power Rule for differentiation.", "answer": "d/dx[x^n] = nx^(n-1). Multiply by the exponent, then reduce it by 1."},
+    {"question": "What is an indefinite integral?", "answer": "An integral without limits. It gives a family of functions and always includes a constant C."},
+    {"question": "Define a limit in calculus.", "answer": "A limit describes the value a function approaches as the input gets close to a particular point."},
+    {"question": "What is the Chain Rule?", "answer": "d/dx[f(g(x))] = f'(g(x)) · g'(x). Used when differentiating composite functions."},
+    {"question": "What is the derivative of e^x?", "answer": "e^x. The exponential function is its own derivative."},
+    {"question": "State the Product Rule.", "answer": "d/dx[u·v] = u'v + uv'. Differentiate each factor and apply alternately."}
+  ],
+  "CHM_102": [
+    {"question": "What is Avogadro's number?", "answer": "6.022 × 10²³. The number of particles in one mole of a substance."},
+    {"question": "State the ideal gas law.", "answer": "PV = nRT, where P=pressure, V=volume, n=moles, R=gas constant, T=temperature."},
+    {"question": "Define oxidation in terms of electrons.", "answer": "Oxidation is the LOSS of electrons. Remember OIL RIG: Oxidation Is Loss, Reduction Is Gain."},
+    {"question": "What is a buffer solution?", "answer": "A solution that resists changes in pH when small amounts of acid or base are added."},
+    {"question": "Define electronegativity.", "answer": "The ability of an atom to attract electrons toward itself in a chemical bond. Fluorine has the highest electronegativity."}
+  ],
+  "PHY_102": [
+    {"question": "State Newton's Second Law of Motion.", "answer": "F = ma. Force equals mass times acceleration."},
+    {"question": "What is the SI unit of electric charge?", "answer": "The Coulomb (C)."},
+    {"question": "State Ohm's Law.", "answer": "V = IR. Voltage equals current times resistance."},
+    {"question": "Define work done in physics.", "answer": "W = F·d·cos(θ). Work is force times displacement in the direction of the force."},
+    {"question": "What is the speed of light in vacuum?", "answer": "Approximately 3 × 10⁸ m/s."}
+  ],
+  "PHY_104": [
+    {"question": "What is Simple Harmonic Motion (SHM)?", "answer": "Oscillatory motion where the restoring force is proportional to displacement: F = -kx."},
+    {"question": "Define resonance in waves.", "answer": "Resonance occurs when a system is driven at its natural frequency, causing maximum amplitude oscillations."},
+    {"question": "What is Snell's Law?", "answer": "n₁sin(θ₁) = n₂sin(θ₂). Relates the angles of incidence and refraction at a boundary between two media."},
+    {"question": "Define the period of a pendulum.", "answer": "T = 2π√(L/g). The period depends on length L and gravity g, not the mass."}
+  ],
+  "STA_112": [
+    {"question": "Define the mean of a dataset.", "answer": "The arithmetic average: sum of all values divided by the number of values. μ = Σx / n."},
+    {"question": "What is standard deviation?", "answer": "A measure of how spread out values are from the mean. A low SD means values are close to the mean."},
+    {"question": "Define probability.", "answer": "P(A) = Number of favorable outcomes / Total number of outcomes. Ranges from 0 to 1."},
+    {"question": "What is the normal distribution?", "answer": "A symmetric, bell-shaped distribution where mean = median = mode. Described by μ and σ."},
+    {"question": "State Bayes' Theorem.", "answer": "P(A|B) = P(B|A)·P(A) / P(B). Updates probability based on new evidence."}
+  ]
+}

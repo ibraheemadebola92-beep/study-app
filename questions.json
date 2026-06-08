@@ -1,0 +1,156 @@
+{
+  "MTH_102": [
+    {
+      "question": "If f(x) = x³ − 3x² + 2x, what is f'(x)?",
+      "options": ["3x² − 6x + 2", "x² − 3x + 2", "3x² − 3x + 2", "6x − 6"],
+      "answer": "3x² − 6x + 2",
+      "explanation": "Apply the power rule to each term: d/dx[x³]=3x², d/dx[3x²]=6x, d/dx[2x]=2."
+    },
+    {
+      "question": "What is the integral of 2x?",
+      "options": ["x²", "x² + C", "2x² + C", "x + C"],
+      "answer": "x² + C",
+      "explanation": "∫2x dx = 2·(x²/2) + C = x² + C."
+    },
+    {
+      "question": "What is the limit of (sin x)/x as x approaches 0?",
+      "options": ["0", "∞", "1", "Undefined"],
+      "answer": "1",
+      "explanation": "This is a standard limit: lim(x→0) sin(x)/x = 1."
+    },
+    {
+      "question": "The derivative of ln(x) is:",
+      "options": ["1/x", "x", "ln(x)/x", "e^x"],
+      "answer": "1/x",
+      "explanation": "d/dx[ln(x)] = 1/x for x > 0."
+    },
+    {
+      "question": "Which rule is used to differentiate f(x) = (x² + 1)⁵?",
+      "options": ["Product Rule", "Quotient Rule", "Chain Rule", "Power Rule only"],
+      "answer": "Chain Rule",
+      "explanation": "The function is a composite; apply Chain Rule: 5(x²+1)⁴ · 2x."
+    }
+  ],
+  "CHM_102": [
+    {
+      "question": "How many moles are in 44g of CO₂? (Molar mass = 44 g/mol)",
+      "options": ["0.5 mol", "1 mol", "2 mol", "44 mol"],
+      "answer": "1 mol",
+      "explanation": "Moles = mass / molar mass = 44 / 44 = 1 mol."
+    },
+    {
+      "question": "In the reaction: Zn + CuSO₄ → ZnSO₄ + Cu, which element is oxidized?",
+      "options": ["Cu", "Zn", "S", "O"],
+      "answer": "Zn",
+      "explanation": "Zn loses electrons (goes from 0 to +2), so it is oxidized."
+    },
+    {
+      "question": "What is the pH of a neutral solution at 25°C?",
+      "options": ["0", "7", "14", "1"],
+      "answer": "7",
+      "explanation": "At 25°C, pure water has [H⁺] = 10⁻⁷ M, so pH = 7."
+    },
+    {
+      "question": "Which gas law states that volume is proportional to temperature at constant pressure?",
+      "options": ["Boyle's Law", "Charles's Law", "Avogadro's Law", "Gay-Lussac's Law"],
+      "answer": "Charles's Law",
+      "explanation": "Charles's Law: V/T = constant at fixed pressure."
+    },
+    {
+      "question": "The hybridization of carbon in methane (CH₄) is:",
+      "options": ["sp", "sp²", "sp³", "sp³d"],
+      "answer": "sp³",
+      "explanation": "Carbon forms 4 single bonds in CH₄, requiring sp³ hybridization (tetrahedral geometry)."
+    }
+  ],
+  "PHY_102": [
+    {
+      "question": "A force of 10N acts on a 2kg object. What is the acceleration?",
+      "options": ["5 m/s²", "20 m/s²", "0.2 m/s²", "12 m/s²"],
+      "answer": "5 m/s²",
+      "explanation": "F = ma → a = F/m = 10/2 = 5 m/s²."
+    },
+    {
+      "question": "What is the SI unit of electric potential?",
+      "options": ["Ampere", "Ohm", "Volt", "Watt"],
+      "answer": "Volt",
+      "explanation": "Electric potential (voltage) is measured in Volts (V)."
+    },
+    {
+      "question": "A resistor of 4Ω carries a current of 3A. What is the voltage across it?",
+      "options": ["1.3 V", "7 V", "12 V", "0.75 V"],
+      "answer": "12 V",
+      "explanation": "V = IR = 3 × 4 = 12 V."
+    },
+    {
+      "question": "Which of the following is a vector quantity?",
+      "options": ["Speed", "Mass", "Temperature", "Velocity"],
+      "answer": "Velocity",
+      "explanation": "Velocity has both magnitude and direction, making it a vector. Speed is scalar."
+    },
+    {
+      "question": "The work done when a force of 5N moves an object 4m in the direction of the force is:",
+      "options": ["1.25 J", "9 J", "20 J", "0.8 J"],
+      "answer": "20 J",
+      "explanation": "W = F × d = 5 × 4 = 20 J."
+    }
+  ],
+  "PHY_104": [
+    {
+      "question": "The period of a simple pendulum depends on:",
+      "options": ["Mass of the bob", "Length of the string", "Amplitude of swing", "Material of the bob"],
+      "answer": "Length of the string",
+      "explanation": "T = 2π√(L/g). Period depends only on length L and gravity g."
+    },
+    {
+      "question": "Which wave property does NOT change when light passes from air into glass?",
+      "options": ["Speed", "Wavelength", "Frequency", "Direction"],
+      "answer": "Frequency",
+      "explanation": "Frequency remains constant during refraction. Speed and wavelength change."
+    },
+    {
+      "question": "In SHM, the restoring force is:",
+      "options": ["Constant", "Proportional to velocity", "Proportional to displacement", "Independent of position"],
+      "answer": "Proportional to displacement",
+      "explanation": "F = -kx. The restoring force is proportional to and opposite in direction to displacement."
+    },
+    {
+      "question": "Sound travels fastest in:",
+      "options": ["Vacuum", "Air", "Water", "Steel"],
+      "answer": "Steel",
+      "explanation": "Sound speed increases with medium density/elasticity: steel > water > air. No sound in vacuum."
+    }
+  ],
+  "STA_112": [
+    {
+      "question": "The mean of {2, 4, 6, 8, 10} is:",
+      "options": ["5", "6", "7", "8"],
+      "answer": "6",
+      "explanation": "Mean = (2+4+6+8+10)/5 = 30/5 = 6."
+    },
+    {
+      "question": "Which measure of central tendency is most affected by outliers?",
+      "options": ["Mean", "Median", "Mode", "Range"],
+      "answer": "Mean",
+      "explanation": "The mean uses all values, so extreme outliers pull it significantly."
+    },
+    {
+      "question": "If P(A) = 0.4 and P(B) = 0.5 and A, B are independent, then P(A∩B) is:",
+      "options": ["0.9", "0.2", "0.1", "0.45"],
+      "answer": "0.2",
+      "explanation": "For independent events: P(A∩B) = P(A)·P(B) = 0.4 × 0.5 = 0.2."
+    },
+    {
+      "question": "In a normal distribution, approximately what % of data falls within 1 standard deviation of the mean?",
+      "options": ["50%", "68%", "95%", "99.7%"],
+      "answer": "68%",
+      "explanation": "The empirical rule: 68% within ±1σ, 95% within ±2σ, 99.7% within ±3σ."
+    },
+    {
+      "question": "The median of {3, 1, 4, 1, 5, 9, 2, 6} is:",
+      "options": ["3", "3.5", "4", "5"],
+      "answer": "3.5",
+      "explanation": "Sorted: {1,1,2,3,4,5,6,9}. Median = (3+4)/2 = 3.5."
+    }
+  ]
+}

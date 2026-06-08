@@ -1,0 +1,160 @@
+{
+  "MTH_102": [
+    {
+      "title": "Differentiation",
+      "content": "Differentiation is the process of finding the <b>derivative</b> of a function — the rate at which it changes with respect to a variable. The derivative of f(x) at a point gives the slope of the tangent line to the curve at that point.",
+      "key_points": [
+        "Power Rule: d/dx[xⁿ] = nxⁿ⁻¹",
+        "Product Rule: d/dx[uv] = u'v + uv'",
+        "Quotient Rule: d/dx[u/v] = (u'v − uv') / v²",
+        "Chain Rule: d/dx[f(g(x))] = f'(g(x)) · g'(x)",
+        "d/dx[sin x] = cos x, d/dx[cos x] = −sin x",
+        "d/dx[eˣ] = eˣ, d/dx[ln x] = 1/x"
+      ]
+    },
+    {
+      "title": "Integration",
+      "content": "Integration is the reverse of differentiation. It finds the <b>area under a curve</b>. Definite integrals have limits and give a numerical value, while indefinite integrals include an arbitrary constant C.",
+      "key_points": [
+        "∫xⁿ dx = xⁿ⁺¹/(n+1) + C (n ≠ −1)",
+        "∫sin x dx = −cos x + C",
+        "∫cos x dx = sin x + C",
+        "∫eˣ dx = eˣ + C",
+        "∫1/x dx = ln|x| + C",
+        "Fundamental Theorem: ∫[a to b] f(x)dx = F(b) − F(a)"
+      ]
+    },
+    {
+      "title": "Limits",
+      "content": "A limit describes the value a function <b>approaches</b> as the input gets close to a particular point. Limits are the foundation of calculus — used in defining derivatives and integrals.",
+      "key_points": [
+        "lim(x→0) sin(x)/x = 1",
+        "lim(x→∞) 1/x = 0",
+        "L'Hôpital's Rule: For 0/0 or ∞/∞ forms, differentiate numerator and denominator",
+        "A limit exists only if the left-hand and right-hand limits are equal"
+      ]
+    }
+  ],
+  "CHM_102": [
+    {
+      "title": "Stoichiometry",
+      "content": "Stoichiometry deals with the <b>quantitative relationships</b> between reactants and products in chemical reactions. It relies on the mole concept and balanced equations.",
+      "key_points": [
+        "Moles = Mass / Molar Mass",
+        "Number of particles = Moles × 6.022 × 10²³",
+        "Molar volume of gas at STP = 22.4 L/mol",
+        "Limiting reagent determines max product formed",
+        "% yield = (actual yield / theoretical yield) × 100"
+      ]
+    },
+    {
+      "title": "Electrochemistry",
+      "content": "Electrochemistry studies the relationship between <b>chemical reactions and electrical energy</b>. It includes redox reactions, galvanic cells, and electrolysis.",
+      "key_points": [
+        "OIL RIG: Oxidation Is Loss, Reduction Is Gain (of electrons)",
+        "Anode: oxidation occurs (negative in galvanic cell)",
+        "Cathode: reduction occurs (positive in galvanic cell)",
+        "EMF = E°cathode − E°anode",
+        "Faraday's constant F = 96,485 C/mol"
+      ]
+    },
+    {
+      "title": "Acid-Base Chemistry",
+      "content": "Acids donate protons (H⁺) and bases accept them (Brønsted-Lowry definition). The strength of an acid/base is measured by pH and dissociation constants.",
+      "key_points": [
+        "pH = −log[H⁺]",
+        "pH + pOH = 14 (at 25°C)",
+        "Strong acids: HCl, HNO₃, H₂SO₄, HBr, HI, HClO₄",
+        "Buffer: weak acid + its conjugate base",
+        "Henderson-Hasselbalch: pH = pKa + log([A⁻]/[HA])"
+      ]
+    }
+  ],
+  "PHY_102": [
+    {
+      "title": "Newton's Laws of Motion",
+      "content": "Newton's three laws form the foundation of <b>classical mechanics</b>, describing how objects move and interact with forces.",
+      "key_points": [
+        "1st Law (Inertia): An object stays at rest or in uniform motion unless acted on by a net force",
+        "2nd Law: F = ma (force = mass × acceleration)",
+        "3rd Law: For every action, there is an equal and opposite reaction",
+        "Weight W = mg (g ≈ 9.8 m/s² on Earth)",
+        "Momentum p = mv; Impulse J = Ft = Δp"
+      ]
+    },
+    {
+      "title": "Electricity & Magnetism",
+      "content": "Electricity involves the flow of charge through conductors. Magnetism arises from moving charges. Together they form <b>electromagnetism</b>.",
+      "key_points": [
+        "Ohm's Law: V = IR",
+        "Power: P = IV = I²R = V²/R",
+        "Series resistors: R_total = R₁ + R₂ + ...",
+        "Parallel resistors: 1/R_total = 1/R₁ + 1/R₂ + ...",
+        "Coulomb's Law: F = kq₁q₂/r²",
+        "Electric field E = F/q = kQ/r²"
+      ]
+    }
+  ],
+  "PHY_104": [
+    {
+      "title": "Waves and Oscillations",
+      "content": "Waves transfer <b>energy without transferring matter</b>. Oscillations are repetitive back-and-forth motions about an equilibrium position.",
+      "key_points": [
+        "Wave speed: v = fλ (frequency × wavelength)",
+        "Period T = 1/f",
+        "SHM restoring force: F = −kx",
+        "Pendulum period: T = 2π√(L/g)",
+        "Spring period: T = 2π√(m/k)",
+        "Amplitude does NOT affect period in SHM"
+      ]
+    },
+    {
+      "title": "Optics",
+      "content": "Optics is the study of <b>light and its behaviour</b> — reflection, refraction, diffraction, and interference. Light travels at 3×10⁸ m/s in vacuum.",
+      "key_points": [
+        "Law of reflection: angle of incidence = angle of reflection",
+        "Snell's Law: n₁sin θ₁ = n₂sin θ₂",
+        "Total internal reflection occurs when θ > critical angle",
+        "Lens equation: 1/f = 1/v − 1/u",
+        "Magnification m = v/u"
+      ]
+    }
+  ],
+  "STA_112": [
+    {
+      "title": "Descriptive Statistics",
+      "content": "Descriptive statistics <b>summarize and describe</b> the main features of a dataset using measures of central tendency and spread.",
+      "key_points": [
+        "Mean: μ = Σx / n",
+        "Median: middle value when data is sorted",
+        "Mode: most frequently occurring value",
+        "Range = Max − Min",
+        "Variance σ² = Σ(x − μ)² / n",
+        "Standard deviation σ = √Variance"
+      ]
+    },
+    {
+      "title": "Probability",
+      "content": "Probability measures the <b>likelihood of an event</b> occurring. Values range from 0 (impossible) to 1 (certain).",
+      "key_points": [
+        "P(A) = favorable outcomes / total outcomes",
+        "P(A') = 1 − P(A) (complement rule)",
+        "P(A∪B) = P(A) + P(B) − P(A∩B)",
+        "Independent events: P(A∩B) = P(A)·P(B)",
+        "Conditional: P(A|B) = P(A∩B)/P(B)",
+        "Bayes' Theorem: P(A|B) = P(B|A)·P(A) / P(B)"
+      ]
+    },
+    {
+      "title": "Normal Distribution",
+      "content": "The normal distribution is a symmetric, <b>bell-shaped distribution</b> that describes many natural phenomena. It is fully described by its mean (μ) and standard deviation (σ).",
+      "key_points": [
+        "Mean = Median = Mode in a perfect normal distribution",
+        "Empirical rule: 68% within ±1σ, 95% within ±2σ, 99.7% within ±3σ",
+        "Z-score: z = (x − μ) / σ",
+        "Standard normal: μ=0, σ=1",
+        "Use z-table to find probabilities from z-scores"
+      ]
+    }
+  ]
+}
